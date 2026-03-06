@@ -1,0 +1,9 @@
+repos:
+  - repo: local
+    hooks:
+      - id: envsentinel-check
+        name: envsentinel check
+        entry: envsentinel check --schema envsentinel.json --env .env
+        language: system
+        pass_filenames: false
+        files: (^|/)envsentinel\.json$|(^|/)\.env(\..+)?$

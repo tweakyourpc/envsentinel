@@ -1,0 +1,6 @@
+- id: envsentinel-check
+  name: envsentinel check
+  description: Validate .env files against an EnvSentinel contract.
+  entry: envsentinel check
+  language: python
+  pass_filenames: false
